@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1795695458217,
+      "tag": "0000_kasvia_vsl_schema",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1795697173548,
+      "tag": "0001_invite_codes_approval_rules_files",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1795758312216,
+      "tag": "0002_harden_invite_approval_and_role_boundaries",
+      "breakpoints": true
+    }
+  ]
+}

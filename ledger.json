@@ -1,0 +1,68 @@
+{
+ "source": "code-archive",
+ "capabilities": [
+  {
+   "capability": "application code and routes",
+   "source": "Lovable TanStack project archive (kasa-circle-ledger)",
+   "outcome": "Copy app UI, logic, tests and assets",
+   "status": "verified",
+   "next_action": "Verify preview"
+  },
+  {
+   "capability": "database schema",
+   "source": "8 SQL migrations, 16 tables",
+   "outcome": "Recreate in Lovable Cloud",
+   "status": "verified",
+   "next_action": "Apply migration"
+  },
+  {
+   "capability": "application records",
+   "source": "No export in archive",
+   "outcome": "Import when supplied",
+   "status": "pending",
+   "next_action": "Request per-table CSV/JSON export"
+  },
+  {
+   "capability": "user identities and profiles",
+   "source": "No user export",
+   "outcome": "Import with first-login email verification",
+   "status": "pending",
+   "next_action": "Request users export"
+  },
+  {
+   "capability": "authorization",
+   "source": "user_roles + RLS policies",
+   "outcome": "Recreate with schema",
+   "status": "migrate",
+   "next_action": "Verify roles"
+  },
+  {
+   "capability": "AI invitation drafting",
+   "source": "Lovable AI Gateway",
+   "outcome": "Preserve",
+   "status": "migrate",
+   "next_action": "LOVABLE_API_KEY provided by Cloud"
+  },
+  {
+   "capability": "Gmail invitation sending",
+   "source": "GOOGLE_MAIL_API_KEY connector",
+   "outcome": "Preserve code",
+   "status": "pending",
+   "next_action": "Connect Gmail when needed"
+  },
+  {
+   "capability": "public endpoints/webhooks/schedules",
+   "source": "none detected",
+   "outcome": "n/a",
+   "status": "verified",
+   "next_action": "None"
+  },
+  {
+   "capability": "cutover",
+   "source": "old Lovable project",
+   "outcome": "Leave untouched",
+   "status": "pending",
+   "next_action": "User decides"
+  }
+ ]
+}
